@@ -6,13 +6,14 @@ Before that I was CTO and fractional CTO for fintechs and payment providers: pay
 
 Found by PharosOne Research, reported to the vendor first.
 
-| Advisory | What was wrong | Severity | Fixed in |
-|---|---|---|---|
-| [PHAROS-2026-001](https://pharosone.ai/advisories/PHAROS-2026-001)<br>CVE-2026-151641 | ToolJet: SQL injection in ToolJet Database | Critical | 4.0.11-lts |
-| [PHAROS-2026-002](https://pharosone.ai/advisories/PHAROS-2026-002)<br>CVE-2026-151642 | ToolJet: credentials returned in data query responses | High | 4.0.11-lts |
-| [PHAROS-2026-003](https://pharosone.ai/advisories/PHAROS-2026-003)<br>CVE-2026-151643 | ToolJet: LDAP bind password readable through a config endpoint | High | 4.0.11-lts |
-| [PHAROS-2026-006](https://pharosone.ai/advisories/PHAROS-2026-006) | Stalwart: memory exhaustion through DMARC and TLS reports, no login needed | High | 1.2.3 |
-| [PHAROS-2026-007](https://pharosone.ai/advisories/PHAROS-2026-007) | Stalwart: memory exhaustion through a PDF attachment, no login needed | High | 1.2.3 |
+**ToolJet**, fixed in 4.0.11-lts
+- Critical: SQL injection in ToolJet Database, [CVE-2026-151641](https://pharosone.ai/advisories/PHAROS-2026-001)
+- High: credentials returned in data query responses, [CVE-2026-151642](https://pharosone.ai/advisories/PHAROS-2026-002)
+- High: LDAP bind password readable through a config endpoint, [CVE-2026-151643](https://pharosone.ai/advisories/PHAROS-2026-003)
+
+**Stalwart**, fixed in 1.2.3
+- High: memory exhaustion through DMARC and TLS reports, no login needed, [PHAROS-2026-006](https://pharosone.ai/advisories/PHAROS-2026-006)
+- High: memory exhaustion through a PDF attachment, no login needed, [PHAROS-2026-007](https://pharosone.ai/advisories/PHAROS-2026-007)
 
 The rest, including reports whose details are not public yet, are in the [advisory registry](https://pharosone.ai/advisories).
 
