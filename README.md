@@ -6,15 +6,15 @@ Before that I was CTO and fractional CTO for fintechs and payment providers: pay
 
 Found by PharosOne Research, reported to the vendor first.
 
-| Advisory | Product | Severity | What was wrong | Fixed in |
-|---|---|---|---|---|
-| [PHAROS-2026-001](https://pharosone.ai/advisories/PHAROS-2026-001), CVE-2026-151641 | ToolJet | Critical | SQL injection in ToolJet Database | 4.0.11-lts |
-| [PHAROS-2026-002](https://pharosone.ai/advisories/PHAROS-2026-002), CVE-2026-151642 | ToolJet | High | Credentials returned in data query responses | 4.0.11-lts |
-| [PHAROS-2026-003](https://pharosone.ai/advisories/PHAROS-2026-003), CVE-2026-151643 | ToolJet | High | LDAP bind password readable through a config endpoint | 4.0.11-lts |
-| [PHAROS-2026-006](https://pharosone.ai/advisories/PHAROS-2026-006) | Stalwart | High | Memory exhaustion through DMARC and TLS reports, no login needed | 1.2.3 |
-| [PHAROS-2026-007](https://pharosone.ai/advisories/PHAROS-2026-007) | Stalwart | High | Memory exhaustion through a PDF attachment, no login needed | 1.2.3 |
+| Advisory | What was wrong | Severity | Fixed in |
+|---|---|---|---|
+| [PHAROS-2026-001](https://pharosone.ai/advisories/PHAROS-2026-001)<br>CVE-2026-151641 | ToolJet: SQL injection in ToolJet Database | Critical | 4.0.11-lts |
+| [PHAROS-2026-002](https://pharosone.ai/advisories/PHAROS-2026-002)<br>CVE-2026-151642 | ToolJet: credentials returned in data query responses | High | 4.0.11-lts |
+| [PHAROS-2026-003](https://pharosone.ai/advisories/PHAROS-2026-003)<br>CVE-2026-151643 | ToolJet: LDAP bind password readable through a config endpoint | High | 4.0.11-lts |
+| [PHAROS-2026-006](https://pharosone.ai/advisories/PHAROS-2026-006) | Stalwart: memory exhaustion through DMARC and TLS reports, no login needed | High | 1.2.3 |
+| [PHAROS-2026-007](https://pharosone.ai/advisories/PHAROS-2026-007) | Stalwart: memory exhaustion through a PDF attachment, no login needed | High | 1.2.3 |
 
-Everything else, including reports still waiting for a fix, is in the [advisory registry](https://pharosone.ai/advisories).
+The rest, including reports whose details are not public yet, are in the [advisory registry](https://pharosone.ai/advisories).
 
 ### Open source
 
