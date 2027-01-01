@@ -29,4 +29,4 @@ The rest, including reports whose details are not public yet, are in the [adviso
 - [LLM attack rewrites lost to static variants](https://pharosone.ai/research/variation-policies-and-llm-judged-scoring-study): five ways to vary an attack, tested on one support agent
 - [Securing a coding agent harness](https://pharosone.ai/knowledge/secure-ai-coding-agent-harness): five layers, and four failures from production
 
-[LinkedIn](https://www.linkedin.com/in/dmitry-shirokov/) · found a bug in our software? [Disclosure policy](https://pharosone.ai/security)
+[X](https://x.com/0xshrk) · [LinkedIn](https://www.linkedin.com/in/dmitry-shirokov/) · found a bug in our software? [Disclosure policy](https://pharosone.ai/security)
